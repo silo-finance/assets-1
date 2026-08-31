@@ -62,7 +62,7 @@
   },
   "dependencies": {
     "codecov": "^3.8.3",
-    "jsondiffpatch": "^0.4.1"
+    "jsondiffpatch": "^0.7.6"
   },
   "jest": {
     "setupFilesAfterEnv": [
